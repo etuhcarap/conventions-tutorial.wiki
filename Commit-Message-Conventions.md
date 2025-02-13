@@ -151,3 +151,7 @@ feat(#1): 회원 가입 API 구현
 | config    | 프로젝트 환경 설정에 관한 커밋             |
 | style     | 코드 스타일 혹은 포맷 등에 관한 커밋         |
 | chore     | 자잘한 수정에 대한 커밋                 |
+
+---
+# 참조 URL
+- [AngularJS Git Commit Message Conventions](https://gist.github.com/stephenparish/9941e89d80e2bc58a153)
