@@ -10,6 +10,13 @@
     - 공통 성격을 지닌 코드 혹은 설정 부
 - infra : 외부 Infrastructure와 연동을 담당하는 모듈 계층
     - aws, sms 발송 등 외부 시스템과 연동을 담당 부
+```tree
+com.example.project
+ ├── domain     # 도메인 모듈 계층
+ ├── global     # 공통 모듈 계층
+ ├── infra      # 인프라 연동 계층
+...
+```
 
 ## Second Depth Layer
 ### Domain package의 하위 depth package
@@ -21,9 +28,33 @@
   - repository: 데이터 접근 계층(JPA Repository)
 - excption : 도메인이 발생시키는 예외 처리를 위한 비지니즈 Exception 클래스
 
+```tree
+domain
+ ├── controller
+ │   ├── dto
+ ├── service
+ │   ├── usecase
+ │   ├── facade
+ ├── domain
+ │   ├── entity     
+ │   ├── repository
+ ├── excption
+...
+```
+
+
 ### Global package의 하위 depth package
 - common : 전체 프로젝트에서 공통으로 사용될 수 있는 객체
   - e.g. 페이징 처리를 위한 Request, 공통 응답을 위한 Response
 - config : Application 구동에 필요한 설정
 - error : 예외 핸들링을 담당하는 클래스, 공통 오류 응답을 위한 객체 등
 - util : 유틸성 클래스
+```tree
+global
+ ├── common
+ ├── config
+ ├── error
+ ├── util
+ ├── security
+...
+```
