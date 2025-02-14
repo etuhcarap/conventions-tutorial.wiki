@@ -1,4 +1,5 @@
 <img width="912" alt="image" src="https://github.com/user-attachments/assets/a2f9d1af-f7d6-4723-a1bb-b4eb83f6b765" />
+
 - Name : 프로젝트 이름을 입력하세요
 - Location : 자신의 컴퓨터에 해당 프로젝트가 저장될 경로를 설정하세요
 - Language : 프로젝트 개발시 사용할 언어를 선택하세요
